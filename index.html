@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>光影叙事 · 摄影师黄凯</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== 导航栏 ===== -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">光影叙事</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#services">服务</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== Hero 首屏 ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">黄 凯</h1>
+            <p class="hero-subtitle">用镜头捕捉世界的光影与温度</p>
+            <p class="hero-tagline">人像 · 风光 · 商业摄影</p>
+            <a href="#portfolio" class="btn btn-primary">探索作品</a>
+        </div>
+    </section>
+
+    <!-- ===== 作品集 ===== -->
+    <section class="section" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">PORTFOLIO</span>
+                <h2>精选作品</h2>
+                <p>每一张照片，都是一个故事</p>
+            </div>
+            <div class="filter-btns" id="filterBtns">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="portrait">人像</button>
+                <button class="filter-btn" data-filter="landscape">风光</button>
+                <button class="filter-btn" data-filter="commercial">商业</button>
+                <button class="filter-btn" data-filter="street">街拍</button>
+            </div>
+            <div class="gallery" id="gallery">
+                <!-- 图片由 JS 动态生成，占位图使用 picsum.photos -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 关于我 ===== -->
+    <section class="section about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <div class="about-img-frame">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="摄影师肖像">
+                </div>
+            </div>
+            <div class="about-text">
+                <span class="section-label">ABOUT</span>
+                <h2>关于我</h2>
+                <p>
+                    你好，我是黄凯，一名常驻上海的自由摄影师。十年前，一台借来的相机让我第一次透过取景器看世界——从此便再也无法放下。
+                </p>
+                <p>
+                    我相信摄影的本质是「看见」——看见光线如何洒落，看见情绪如何流淌，看见平凡日常中不平凡的瞬间。无论是人像、风光还是商业摄影，我追求的始终是真实、有温度的作品。
+                </p>
+                <p>
+                    曾与《VOGUE》、《国家地理旅行者》等杂志合作，作品在上海当代艺术博物馆、东京OPERA画廊展出。
+                </p>
+                <div class="about-stats">
+                    <div class="stat"><span class="stat-num">10+</span><span class="stat-label">年经验</span></div>
+                    <div class="stat"><span class="stat-num">500+</span><span class="stat-label">项目完成</span></div>
+                    <div class="stat"><span class="stat-num">15+</span><span class="stat-label">国家</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 服务 ===== -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">SERVICES</span>
+                <h2>服务项目</h2>
+                <p>为你量身定制的摄影方案</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>人像摄影</h3>
+                    <p>个人写真、情侣照、全家福、职业形象照。捕捉最真实动人的你。</p>
+                    <span class="service-price">起价 ¥2,800</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏔️</div>
+                    <h3>风光旅拍</h3>
+                    <p>国内外旅行跟拍，定制路线，让你的旅程留下最震撼的影像记忆。</p>
+                    <span class="service-price">起价 ¥5,800</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>商业摄影</h3>
+                    <p>产品拍摄、品牌视觉、空间展示、活动纪录。提升品牌质感。</p>
+                    <span class="service-price">按项目报价</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎬</div>
+                    <h3>后期制作</h3>
+                    <p>专业修图、色彩分级、视频剪辑。让原始素材焕发最大光彩。</p>
+                    <span class="service-price">起价 ¥800/张</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 客户评价 ===== -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">TESTIMONIALS</span>
+                <h2>客户心声</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"黄凯的镜头有一种魔力——他能让最紧张的人在三分钟内完全放松，然后拍出你从未见过的自己。"</p>
+                    <div class="testimonial-author">
+                        <strong>林小姐</strong><span> · 个人写真客户</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"我们品牌的全系列产品图都由黄凯操刀，交付质量稳定，审美在线，沟通极其顺畅。"</p>
+                    <div class="testimonial-author">
+                        <strong>周总监</strong><span> · 某家居品牌市场部</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"婚礼当天的照片我们看哭了——他不只是拍下了发生了什么，而是拍下了我们感受到了什么。"</p>
+                    <div class="testimonial-author">
+                        <strong>陈先生 & 王女士</strong><span> · 婚礼摄影客户</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">CONTACT</span>
+                <h2>预约拍摄</h2>
+                <p>期待与你一起创造美好的影像</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="你的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="邮箱地址" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="拍摄类型（人像/风光/商业...）">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="告诉我你的想法..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">发送消息</button>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>邮箱</h4>
+                            <p>hello@huangkai.photo</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>电话</h4>
+                            <p>+86 138-0000-1234</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>地址</h4>
+                            <p>上海市黄浦区建国中路10号</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🌐</span>
+                        <div>
+                            <h4>社交</h4>
+                            <p>微博 / 小红书 / Instagram @huangkai_photo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-logo">光影叙事</p>
+            <p>&copy; 2026 黄凯 · 用镜头讲述你的故事</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
